@@ -29,14 +29,14 @@ h3{font-size:1.25rem;margin-bottom:.6rem;color:var(--gold)}
 p{margin:0 0 1rem;max-width:62ch}
 
 header{position:sticky;top:env(safe-area-inset-top,0px);z-index:11;background:var(--bg);border-bottom:1px solid var(--line)}
-header .wrap{display:flex;align-items:center;justify-content:space-between;height:56px}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:76px}
 .mini{font-family:Montserrat,sans-serif;font-style:italic;font-weight:900;font-size:1.3rem;text-decoration:none;color:var(--gold)}
 .mini sup{font-size:.7em}
 nav{display:flex;gap:1.4rem;font-size:.9rem;overflow-x:auto}
 nav a{text-decoration:none;color:var(--muted);white-space:nowrap}
 nav a:hover{color:var(--gold)}
 
-.hero{padding:5rem 0 4rem;border-bottom:1px solid var(--line)}
+.hero{padding:0 0 4rem;border-bottom:1px solid var(--line)}
 .logo{display:flex;align-items:flex-end;gap:.4rem;font-family:Montserrat,sans-serif;font-style:italic;color:var(--gold);line-height:.85}
 .logo .s{font-weight:900;font-size:clamp(7rem,22vw,15rem);letter-spacing:-.06em;position:relative;padding-right:.25em;color:var(--gold2)}
 .logo .s sup{position:absolute;top:.02em;right:0;font-size:.5em;line-height:1;font-weight:800}
@@ -44,6 +44,26 @@ nav a:hover{color:var(--gold)}
 .tagline{font-family:Montserrat,sans-serif;font-style:italic;font-size:clamp(1.1rem,2.6vw,1.6rem);margin:2rem 0 0;color:var(--text)}
 .intro{margin-top:1rem;color:var(--muted)}
 
+.brand{display:flex;align-items:center}
+.brand img{display:block;height:54px;width:auto}
+.intro-block{padding-top:3.5rem}
+.intro-block .intro{margin-top:0}
+.showcase{display:flex;height:min(76vh,700px);min-height:420px;overflow-x:clip;background:var(--bg)}
+.prod{position:relative;flex:1 1 0;min-width:0;margin-left:-5vw;color:#fff;cursor:pointer;transition:flex-grow .5s ease;clip-path:polygon(5vw 0,100% 0,calc(100% - 5vw) 100%,0 100%)}
+.prod:first-child{margin-left:0;clip-path:polygon(0 0,100% 0,calc(100% - 5vw) 100%,0 100%)}
+.prod:last-child{clip-path:polygon(5vw 0,100% 0,100% 100%,0 100%)}
+.prod:hover,.prod:focus-visible{flex-grow:1.7;z-index:2;outline:0}
+.art{position:absolute;inset:0;background:linear-gradient(160deg,var(--sand),var(--amber));filter:grayscale(1) brightness(.8);transition:filter .5s ease}
+.prod:nth-child(2) .art{background:linear-gradient(160deg,var(--gold2),var(--tan))}
+.prod:nth-child(3) .art{background:linear-gradient(160deg,var(--tan),var(--amber))}
+.prod:nth-child(4) .art{background:linear-gradient(160deg,var(--amber),var(--gold2))}
+.art img{display:block;width:100%;height:100%;object-fit:cover;transform:scale(1);transition:transform .6s ease}
+.prod:hover .art,.prod:focus-visible .art{filter:none}
+.prod:hover .art img,.prod:focus-visible .art img{transform:scale(1.12)}
+.cap{position:absolute;left:0;right:0;bottom:0;padding:4rem 1.5rem 1.6rem 6vw;background:linear-gradient(transparent,rgba(0,0,0,.7))}
+.cap b{display:block;font-family:Montserrat,sans-serif;font-style:italic;font-weight:800;font-size:1.3rem}
+.cap span{font-size:.85rem;opacity:.85}
+@media (prefers-reduced-motion:reduce){.prod,.art,.art img{transition:none}}
 .logo-img{display:block;width:min(560px,100%);height:auto}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .ladder{display:flex;gap:.5rem;margin-top:3rem;flex-wrap:wrap}
@@ -87,7 +107,11 @@ footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
   .col{padding:1.4rem 0;border-left:0;border-top:1px solid var(--line)}
   .col:first-child{border-top:0;padding-top:0}
   nav{gap:1rem}
-  .hero{padding-top:3rem}
+  .hero{padding-top:0}
+  .showcase{flex-direction:column;height:auto;min-height:0}
+  .prod,.prod:first-child,.prod:last-child{margin-left:0;height:170px;flex:none;clip-path:none}
+  .cap{padding-left:1.4rem}
+  .brand img{height:44px}
 }
 </style>
 </head>
@@ -95,8 +119,9 @@ footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
 <script>document.documentElement.classList.add('js')</script>
 <header>
   <div class="wrap">
-    <a class="mini" href="#inicio" aria-label="S+ Experiences">S<sup>+</sup></a>
+    <a class="brand" href="#inicio" aria-label="S+ Experiences"><img src="img/S%2B%20Experiences%20logo%20Eslogan.png" alt="S+ Experiences" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'mini',innerHTML:'S<sup>+</sup> Experiences'}))"></a>
     <nav>
+      <a href="#juegos">Juegos</a>
       <a href="#proposito">Propósito y valores</a>
       <a href="#nombre">Nombre</a>
       <a href="#identidad">Identidad</a>
@@ -107,13 +132,26 @@ footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
 
 <main>
 <div class="hero" id="inicio" data-view="home">
-  <div class="wrap">
-    <h1 class="sr">S+ Experiences</h1>
-    <img class="logo-img" src="img/S%2B%20Experiences%20logo%20Eslogan.png" alt="S+ Experiences. Leaving stories printed in your mind." onerror="this.style.display='none';document.getElementById('logo-fallback').style.display='block'">
-    <div id="logo-fallback" style="display:none">
-      <div class="logo" aria-hidden="true"><span class="s">S<sup>+</sup></span><span class="x">Experiences</span></div>
-      <p class="tagline">“Leaving stories printed in your mind.”</p>
-    </div>
+  <h1 class="sr">S+ Experiences</h1>
+  <div class="showcase" id="juegos">
+    <article class="prod" tabindex="0">
+      <div class="art"><img src="img/Castillo%20G%C3%B3tico%20Bajo%20la%20Luna%20Carmes%C3%AD.png" alt="" onerror="this.style.display='none'"></div>
+      <div class="cap"><b>Castillo bajo la luna carmesí</b><span>Próximamente</span></div>
+    </article>
+    <article class="prod" tabindex="0">
+      <div class="art"><img src="img/Callej%C3%B3n%20cyberpunk%20bajo%20un%20cielo%20rojo.png" alt="" onerror="this.style.display='none'"></div>
+      <div class="cap"><b>Callejón cyberpunk</b><span>Próximamente</span></div>
+    </article>
+    <article class="prod" tabindex="0">
+      <div class="art"><img src="img/Diner%20retro%20bajo%20ne%C3%B3n%20p%C3%BArpura.png" alt="" onerror="this.style.display='none'"></div>
+      <div class="cap"><b>Diner retro de neón</b><span>Próximamente</span></div>
+    </article>
+    <article class="prod" tabindex="0">
+      <div class="art"><img src="img/Castillo%20g%C3%B3tico%20bajo%20la%20luna%20morada.png" alt="" onerror="this.style.display='none'"></div>
+      <div class="cap"><b>Castillo bajo la luna morada</b><span>Próximamente</span></div>
+    </article>
+  </div>
+  <div class="wrap intro-block">
     <p class="intro">Desarrollamos videojuegos e historias pensadas para quedarse en la memoria de quien las juega.</p>
     <div class="ladder" aria-hidden="true" id="ladder">
       <span class="rank">E</span><span class="rank">D</span><span class="rank">C</span><span class="rank">B</span><span class="rank">A</span><span class="rank on">S</span><span class="rank top">S+</span>
