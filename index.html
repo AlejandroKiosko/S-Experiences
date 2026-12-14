@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>S+ Experiences</title>
+<meta name="claude:search" content="Página de marca de S+ Experiences, una desarrolladora de videojuegos. Presenta el significado del nombre inspirado en los rangos S y S+ japoneses, su paleta dorada y sus referentes. Una vista aparte reúne la misión, la visión y los valores. Estilo blanco con acentos dorados, similar a la web de un estudio de videojuegos.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;0,700;1,400;1,800;1,900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#ffffff; --surface:#faf5e8; --text:#1f1a10; --muted:#6a5f48; --line:#eadfc4;
+  --gold:#9a6c10; --sand:#DCC99A; --gold2:#C9A04A; --amber:#C0832F; --tan:#BFA07A;
+  --on-gold:#1a1308;
+  box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+:root{color-scheme:light}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 64px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:Candara,Montserrat,sans-serif;font-size:1.05rem;line-height:1.7}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 1.5rem}
+h1,h2,h3{font-family:Montserrat,sans-serif;font-style:italic;font-weight:800;line-height:1.1;margin:0}
+h2{font-size:clamp(1.8rem,4vw,2.6rem);margin-bottom:1.2rem}
+h3{font-size:1.25rem;margin-bottom:.6rem;color:var(--gold)}
+p{margin:0 0 1rem;max-width:62ch}
+
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:11;background:var(--bg);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:56px}
+.mini{font-family:Montserrat,sans-serif;font-style:italic;font-weight:900;font-size:1.3rem;text-decoration:none;color:var(--gold)}
+.mini sup{font-size:.7em}
+nav{display:flex;gap:1.4rem;font-size:.9rem;overflow-x:auto}
+nav a{text-decoration:none;color:var(--muted);white-space:nowrap}
+nav a:hover{color:var(--gold)}
+
+.hero{padding:5rem 0 4rem;border-bottom:1px solid var(--line)}
+.logo{display:flex;align-items:flex-end;gap:.4rem;font-family:Montserrat,sans-serif;font-style:italic;color:var(--gold);line-height:.85}
+.logo .s{font-weight:900;font-size:clamp(7rem,22vw,15rem);letter-spacing:-.06em;position:relative;padding-right:.25em;color:var(--gold2)}
+.logo .s sup{position:absolute;top:.02em;right:0;font-size:.5em;line-height:1;font-weight:800}
+.logo .x{font-weight:800;font-size:clamp(1.8rem,6vw,4rem);padding-bottom:.35em;color:var(--text)}
+.tagline{font-family:Montserrat,sans-serif;font-style:italic;font-size:clamp(1.1rem,2.6vw,1.6rem);margin:2rem 0 0;color:var(--text)}
+.intro{margin-top:1rem;color:var(--muted)}
+
+.ladder{display:flex;gap:.5rem;margin-top:3rem;flex-wrap:wrap}
+.rank{font-family:Montserrat,sans-serif;font-style:italic;font-weight:800;min-width:3.2rem;text-align:center;padding:.7rem .9rem;border:1px solid var(--line);color:var(--muted);border-radius:4px;transition:none}
+.rank.on{background:var(--gold2);border-color:var(--gold2);color:var(--on-gold)}
+.rank.top{background:var(--gold);border-color:var(--gold);color:var(--on-gold);font-size:1.15rem}
+.js .rank{opacity:.18;animation:light .45s forwards}
+@keyframes light{to{opacity:1}}
+@media (prefers-reduced-motion:reduce){.js .rank{animation:none;opacity:1}}
+
+section{padding:4.5rem 0;border-bottom:1px solid var(--line)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:3rem}
+.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:0}
+.col{padding:0 1.8rem;border-left:1px solid var(--line)}
+.col:first-child{padding-left:0;border-left:0}
+.col:last-child{padding-right:0}
+
+.scale{display:flex;gap:.4rem;flex-wrap:wrap;margin:1.5rem 0}
+.scale span{font-family:Montserrat,sans-serif;font-style:italic;font-weight:800;padding:.5rem .8rem;border:1px solid var(--line);color:var(--muted);border-radius:4px}
+.scale span.s{border-color:var(--gold2);color:var(--gold)}
+.scale span.sp{background:var(--gold);border-color:var(--gold);color:var(--on-gold)}
+
+.swatches{display:flex;gap:.8rem;margin:1.2rem 0 2rem}
+.sw{width:84px;height:84px;border-radius:6px;display:flex;align-items:flex-end;padding:.4rem;font-size:.7rem;font-family:Montserrat,sans-serif;color:#2a2010}
+.type{display:grid;grid-template-columns:1fr 1fr;gap:2rem;margin-top:1rem}
+.spec{padding:1.4rem;background:var(--surface);border-radius:6px}
+.spec b{display:block;font-size:2.4rem;line-height:1.1;margin-bottom:.4rem;color:var(--gold)}
+.spec small{color:var(--muted)}
+
+.refs{display:flex;flex-wrap:wrap;gap:.8rem 2.5rem;font-family:Montserrat,sans-serif;font-weight:700;font-size:1.2rem;margin-top:1.5rem}
+.refs span{color:var(--text)}
+[hidden]{display:none!important}
+.back{padding:1.2rem 0 0}
+.back a{text-decoration:none;color:var(--gold);font-family:Montserrat,sans-serif;font-weight:700;font-size:.9rem}
+.teaser .cta{display:inline-block;margin-top:.5rem;padding:.8rem 1.4rem;background:var(--gold2);color:var(--on-gold);font-family:Montserrat,sans-serif;font-weight:700;font-style:italic;text-decoration:none;border-radius:4px}
+footer{padding:3rem 0 4rem;color:var(--muted);font-size:.9rem}
+footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+@media (max-width:760px){
+  .two,.cols,.type{grid-template-columns:1fr}
+  .col{padding:1.4rem 0;border-left:0;border-top:1px solid var(--line)}
+  .col:first-child{border-top:0;padding-top:0}
+  nav{gap:1rem}
+  .hero{padding-top:3rem}
+}
+</style>
+</head>
+<body>
+<script>document.documentElement.classList.add('js')</script>
+<header>
+  <div class="wrap">
+    <a class="mini" href="#inicio" aria-label="S+ Experiences">S<sup>+</sup></a>
+    <nav>
+      <a href="#proposito">Propósito y valores</a>
+      <a href="#nombre">Nombre</a>
+      <a href="#identidad">Identidad</a>
+      <a href="#referentes">Referentes</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<div class="hero" id="inicio" data-view="home">
+  <div class="wrap">
+    <h1 class="logo" aria-label="S+ Experiences"><span class="s">S<sup>+</sup></span><span class="x">Experiences</span></h1>
+    <p class="tagline">“Leaving stories printed in your mind.”</p>
+    <p class="intro">Desarrollamos videojuegos e historias pensadas para quedarse en la memoria de quien las juega.</p>
+    <div class="ladder" aria-hidden="true" id="ladder">
+      <span class="rank">E</span><span class="rank">D</span><span class="rank">C</span><span class="rank">B</span><span class="rank">A</span><span class="rank on">S</span><span class="rank top">S+</span>
+    </div>
+  </div>
+</div>
+
+<div class="back" data-view="proposito"><div class="wrap"><a href="#inicio">← Volver al inicio</a></div></div>
+<section id="view-proposito" data-view="proposito">
+  <div class="wrap two">
+    <div>
+      <h2>Misión</h2>
+      <p>S+ Experiences ofrece experiencias que dejan una huella en el usuario. Su propósito es crear y desarrollar historias que desafíen los estándares de la industria, apostando por la innovación y la experimentación.</p>
+      <p>Cada producto mantiene un alto nivel de calidad, y ningún aspecto de su desarrollo debe desconectar al usuario de la experiencia. El resultado buscado es un impacto memorable que permanezca en la mente de quienes interactúan con él.</p>
+    </div>
+    <div>
+      <h2>Visión</h2>
+      <p>Conectar profundamente con el público y proponer una nueva forma de entender y percibir la interacción audiovisual. A través de historias, mundos y experiencias, la marca busca ir más allá del entretenimiento convencional y generar vínculos emocionales que permitan sumergirse en cada propuesta.</p>
+      <p>Esas experiencias no se limitan al momento de jugar: dejan una huella duradera en quienes las viven.</p>
+    </div>
+  </div>
+</section>
+
+<section id="view-valores" data-view="proposito">
+  <div class="wrap">
+    <h2>Lo que nos guía</h2>
+    <div class="cols">
+      <div class="col">
+        <h3>Empatía</h3>
+        <p>Entendemos a fondo al público: sus intereses, necesidades y expectativas. Rompemos las barreras tradicionales entre marca y consumidor y construimos una relación cercana, abierta a la retroalimentación. Así, las experiencias evolucionan con las opiniones de quienes las juegan.</p>
+      </div>
+      <div class="col">
+        <h3>Originalidad</h3>
+        <p>No buscamos solo innovar, sino explorar los límites de la creatividad. Ofrecemos experiencias que se alejan de lo convencional y proponen cosas nunca vistas, experimentando sin limitaciones hasta llegar a territorios que desafían lo concebido en la industria.</p>
+      </div>
+      <div class="col">
+        <h3>Calidad</h3>
+        <p>Cumplimos altos estándares en cada experiencia, con productos a la altura de dejar una huella significativa. Cada detalle contribuye a una experiencia sólida, coherente y memorable, sin comprometer la conexión del jugador con el juego.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="teaser" data-view="home">
+  <div class="wrap">
+    <h2>Propósito y valores</h2>
+    <p>Conoce la misión, la visión y los tres valores que guían cada experiencia que creamos.</p>
+    <a class="cta" href="#proposito">Ver propósito y valores</a>
+  </div>
+</section>
+
+<section id="nombre" data-view="home">
+  <div class="wrap two">
+    <div>
+      <h2>Por qué S+</h2>
+      <p>El nombre nace de los sistemas de calificación japoneses, popularizados por el manga, los videojuegos y otros productos culturales. En ellos, la categoría S representa un nivel de excelencia y S+ simboliza un rango superior.</p>
+      <p>La marca adopta ese concepto para expresar su compromiso con la calidad, la innovación y la creación de experiencias que superen los estándares de excelencia.</p>
+    </div>
+    <div>
+      <h3>Cómo hablamos</h3>
+      <p>Combinamos profesionalismo y cercanía. Transmitimos calidad y confianza sin perder una actitud empática, comprensiva y accesible, para que no haya barreras entre la marca y su público.</p>
+      <div class="scale" aria-hidden="true"><span>C</span><span>B</span><span>A</span><span class="s">S</span><span class="sp">S+</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="identidad" data-view="home">
+  <div class="wrap">
+    <h2>Identidad visual</h2>
+    <p>El logo se construye a partir de una S+ en cursiva e inclinada. Su diseño es limpio y usa las líneas rectas del + para transmitir calidad y precisión.</p>
+    <div class="swatches" role="list">
+      <div class="sw" role="listitem" style="background:#DCC99A">#DCC99A</div>
+      <div class="sw" role="listitem" style="background:#C9A04A">#C9A04A</div>
+      <div class="sw" role="listitem" style="background:#C0832F">#C0832F</div>
+      <div class="sw" role="listitem" style="background:#BFA07A">#BFA07A</div>
+    </div>
+    <div class="type">
+      <div class="spec"><b style="font-family:Candara,Montserrat,sans-serif;font-style:italic">Candara</b><small>Títulos y logotipo de la marca.</small></div>
+      <div class="spec"><b style="font-family:Montserrat,sans-serif">Montserrat</b><small>Textos de apoyo y comunicación.</small></div>
+    </div>
+  </div>
+</section>
+
+<section id="referentes" data-view="home">
+  <div class="wrap">
+    <h2>Dónde nos inspiramos</h2>
+    <p>Estudios que han construido mundos y experiencias con identidad propia.</p>
+    <div class="refs"><span>Sony Interactive Entertainment</span><span>FromSoftware</span><span>Game Freak</span><span>Mojang Studios</span></div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 S+ Experiences</span>
+    <span>“Leaving stories printed in your mind.”</span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var r=document.querySelectorAll('#ladder .rank');
+  r.forEach(function(el,i){el.style.animationDelay=(0.25+i*0.22)+'s'});
+})();
+(function(){
+  function route(){
+    var h=location.hash.slice(1), v=h==='proposito'?'proposito':'home';
+    document.querySelectorAll('[data-view]').forEach(function(el){el.hidden=el.dataset.view!==v});
+    var t=h&&h!=='proposito'?document.getElementById(h):null;
+    if(t){t.scrollIntoView()}else{window.scrollTo(0,0)}
+  }
+  window.addEventListener('hashchange',route);
+  route();
+})();
+</script>
+</body>
+</html>
