@@ -44,6 +44,8 @@ nav a:hover{color:var(--gold)}
 .tagline{font-family:Montserrat,sans-serif;font-style:italic;font-size:clamp(1.1rem,2.6vw,1.6rem);margin:2rem 0 0;color:var(--text)}
 .intro{margin-top:1rem;color:var(--muted)}
 
+.logo-img{display:block;width:min(560px,100%);height:auto}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .ladder{display:flex;gap:.5rem;margin-top:3rem;flex-wrap:wrap}
 .rank{font-family:Montserrat,sans-serif;font-style:italic;font-weight:800;min-width:3.2rem;text-align:center;padding:.7rem .9rem;border:1px solid var(--line);color:var(--muted);border-radius:4px;transition:none}
 .rank.on{background:var(--gold2);border-color:var(--gold2);color:var(--on-gold)}
@@ -106,8 +108,12 @@ footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
 <main>
 <div class="hero" id="inicio" data-view="home">
   <div class="wrap">
-    <h1 class="logo" aria-label="S+ Experiences"><span class="s">S<sup>+</sup></span><span class="x">Experiences</span></h1>
-    <p class="tagline">“Leaving stories printed in your mind.”</p>
+    <h1 class="sr">S+ Experiences</h1>
+    <img class="logo-img" src="img/S%2B%20Experiences%20logo%20Eslogan.png" alt="S+ Experiences. Leaving stories printed in your mind." onerror="this.style.display='none';document.getElementById('logo-fallback').style.display='block'">
+    <div id="logo-fallback" style="display:none">
+      <div class="logo" aria-hidden="true"><span class="s">S<sup>+</sup></span><span class="x">Experiences</span></div>
+      <p class="tagline">“Leaving stories printed in your mind.”</p>
+    </div>
     <p class="intro">Desarrollamos videojuegos e historias pensadas para quedarse en la memoria de quien las juega.</p>
     <div class="ladder" aria-hidden="true" id="ladder">
       <span class="rank">E</span><span class="rank">D</span><span class="rank">C</span><span class="rank">B</span><span class="rank">A</span><span class="rank on">S</span><span class="rank top">S+</span>
