@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>S+ Experiences</title>
-<meta name="claude:search" content="Página de marca de S+ Experiences, una desarrolladora de videojuegos. Presenta el significado del nombre inspirado en los rangos S y S+ japoneses, su paleta dorada y sus referentes. Una vista aparte reúne la misión, la visión y los valores. Estilo blanco con acentos dorados, similar a la web de un estudio de videojuegos.">
+<meta name="claude:search" content="Página de marca de S+ Experiences, una desarrolladora de videojuegos. La portada muestra solo los títulos de sus juegos en paneles diagonales en blanco y negro que se colorean al pasar el mouse. Desde el menú se abren vistas con misión, visión y valores, el significado del nombre S+, la identidad visual y los referentes. Encabezado oscuro con logo blanco y páginas blancas con acentos dorados.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -19,7 +19,7 @@
 html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 64px);scroll-behavior:smooth}
 *,*::before,*::after{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--text);font-family:Candara,Montserrat,sans-serif;font-size:1.05rem;line-height:1.7}
-body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:#0b0906;z-index:10}
 a{color:inherit}
 :focus-visible{outline:2px solid var(--gold);outline-offset:3px}
 .wrap{max-width:1080px;margin:0 auto;padding:0 1.5rem}
@@ -28,16 +28,19 @@ h2{font-size:clamp(1.8rem,4vw,2.6rem);margin-bottom:1.2rem}
 h3{font-size:1.25rem;margin-bottom:.6rem;color:var(--gold)}
 p{margin:0 0 1rem;max-width:62ch}
 
-header{position:sticky;top:env(safe-area-inset-top,0px);z-index:11;background:var(--bg);border-bottom:1px solid var(--line)}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:11;background:#0b0906}
+header::after{content:"";position:absolute;left:0;right:0;top:100%;height:34px;background:linear-gradient(#0b0906,rgba(11,9,6,0));pointer-events:none}
+body.home header{position:absolute;left:0;right:0;top:0;background:linear-gradient(rgba(0,0,0,.75),rgba(0,0,0,0))}
+body.home header::after{display:none}
 header .wrap{display:flex;align-items:center;justify-content:space-between;height:76px}
 .mini{font-family:Montserrat,sans-serif;font-style:italic;font-weight:900;font-size:1.3rem;text-decoration:none;color:var(--gold)}
 .mini sup{font-size:.7em}
 nav{display:flex;gap:1.4rem;font-size:.9rem;overflow-x:auto}
-nav a{display:inline-flex;flex-direction:column;align-items:flex-start;text-decoration:none;color:var(--muted);white-space:nowrap;font-family:Montserrat,sans-serif;font-weight:500;transition:font-weight .25s ease,color .25s ease}
+nav a{display:inline-flex;flex-direction:column;align-items:flex-start;text-decoration:none;color:rgba(255,255,255,.78);white-space:nowrap;font-family:Montserrat,sans-serif;font-weight:500;transition:font-weight .25s ease,color .25s ease}
 nav a::after{content:attr(data-t);font-weight:700;height:0;overflow:hidden;visibility:hidden}
-nav a:hover,nav a:focus-visible{color:var(--gold);font-weight:700}
+nav a:hover,nav a:focus-visible{color:#fff;font-weight:700}
 
-.hero{padding:0 0 4rem;border-bottom:1px solid var(--line)}
+.hero{padding:0}
 .logo{display:flex;align-items:flex-end;gap:.4rem;font-family:Montserrat,sans-serif;font-style:italic;color:var(--gold);line-height:.85}
 .logo .s{font-weight:900;font-size:clamp(7rem,22vw,15rem);letter-spacing:-.06em;position:relative;padding-right:.25em;color:var(--gold2)}
 .logo .s sup{position:absolute;top:.02em;right:0;font-size:.5em;line-height:1;font-weight:800}
@@ -46,10 +49,10 @@ nav a:hover,nav a:focus-visible{color:var(--gold);font-weight:700}
 .intro{margin-top:1rem;color:var(--muted)}
 
 .brand{display:flex;align-items:center}
-.brand img{display:block;height:54px;width:auto}
+.brand img{display:block;height:54px;width:auto;filter:brightness(0) invert(1)}
 .intro-block{padding-top:3.5rem}
 .intro-block .intro{margin-top:0}
-.showcase{display:flex;height:min(76vh,700px);min-height:420px;overflow-x:clip;background:var(--bg)}
+.showcase{display:flex;height:100vh;height:100svh;min-height:480px;overflow-x:clip;background:#0b0906}
 .prod{position:relative;flex:1 1 0;min-width:0;margin-left:-5vw;color:#fff;cursor:pointer;transition:flex-grow .8s cubic-bezier(.22,.61,.36,1);clip-path:polygon(5vw 0,100% 0,calc(100% - 5vw) 100%,0 100%)}
 .prod:first-child{margin-left:0;clip-path:polygon(0 0,100% 0,calc(100% - 5vw) 100%,0 100%)}
 .prod:last-child{clip-path:polygon(5vw 0,100% 0,100% 100%,0 100%)}
@@ -66,7 +69,7 @@ nav a:hover,nav a:focus-visible{color:var(--gold);font-weight:700}
 .prod:hover .cap b,.prod:focus-visible .cap b{font-weight:800}
 .cap span{font-size:.85rem;opacity:.85}
 .burger{display:none;flex-direction:column;gap:6px;background:none;border:0;padding:12px 10px;margin-right:-10px;cursor:pointer}
-.burger span{display:block;width:26px;height:2px;background:var(--text);transition:transform .25s ease,opacity .25s ease}
+.burger span{display:block;width:26px;height:2px;background:#fff;transition:transform .25s ease,opacity .25s ease}
 header.open .burger span:nth-child(1){transform:translateY(8px) rotate(45deg)}
 header.open .burger span:nth-child(2){opacity:0}
 header.open .burger span:nth-child(3){transform:translateY(-8px) rotate(-45deg)}
@@ -112,23 +115,21 @@ footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
   .two,.cols,.type{grid-template-columns:1fr}
   .col{padding:1.4rem 0;border-left:0;border-top:1px solid var(--line)}
   .col:first-child{border-top:0;padding-top:0}
-  header{border-bottom:0}
-  header::after{content:"";position:absolute;left:0;right:0;top:100%;height:34px;background:linear-gradient(var(--bg),rgba(255,255,255,0));pointer-events:none}
   header.open::after{display:none}
   .burger{display:flex}
-  nav{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;padding:.3rem 1.5rem 1rem;background:var(--bg);overflow:visible;font-size:1.1rem;box-shadow:0 22px 24px -14px rgba(0,0,0,.2)}
-  nav a{padding:.9rem 0;border-bottom:1px solid var(--line)}
+  nav{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;padding:.3rem 1.5rem 1rem;background:#0b0906;overflow:visible;font-size:1.1rem}
+  nav a{padding:.9rem 0;border-bottom:1px solid rgba(255,255,255,.14)}
   nav a:last-child{border-bottom:0}
   header.open nav{display:flex}
   .hero{padding-top:0}
-  .showcase{flex-direction:column;height:auto;min-height:0}
-  .prod,.prod:first-child,.prod:last-child{margin-left:0;height:170px;flex:none;clip-path:none}
+  .showcase{flex-direction:column;height:100vh;height:100svh;min-height:0}
+  .prod,.prod:first-child,.prod:last-child{margin-left:0;flex:1 1 0;clip-path:none}
   .cap{padding-left:1.4rem}
   .brand img{height:44px}
 }
 </style>
 </head>
-<body>
+<body class="home">
 <script>document.documentElement.classList.add('js')</script>
 <header>
   <div class="wrap">
@@ -150,30 +151,24 @@ footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
   <div class="showcase" id="juegos">
     <article class="prod" tabindex="0">
       <div class="art"><img src="img/Castillo%20G%C3%B3tico%20Bajo%20la%20Luna%20Carmes%C3%AD.png" alt="" onerror="this.style.display='none'"></div>
-      <div class="cap"><b>Castillo bajo la luna carmesí</b><span>Próximamente</span></div>
+      <div class="cap"><b>Crimsontree</b><span>Próximamente</span></div>
     </article>
     <article class="prod" tabindex="0">
       <div class="art"><img src="img/Callej%C3%B3n%20cyberpunk%20bajo%20un%20cielo%20rojo.png" alt="" onerror="this.style.display='none'"></div>
-      <div class="cap"><b>Callejón cyberpunk</b><span>Próximamente</span></div>
+      <div class="cap"><b>Street alone</b><span>Próximamente</span></div>
     </article>
     <article class="prod" tabindex="0">
       <div class="art"><img src="img/Diner%20retro%20bajo%20ne%C3%B3n%20p%C3%BArpura.png" alt="" onerror="this.style.display='none'"></div>
-      <div class="cap"><b>Diner retro de neón</b><span>Próximamente</span></div>
+      <div class="cap"><b>Here at once</b><span>Próximamente</span></div>
     </article>
     <article class="prod" tabindex="0">
       <div class="art"><img src="img/Castillo%20g%C3%B3tico%20bajo%20la%20luna%20morada.png" alt="" onerror="this.style.display='none'"></div>
-      <div class="cap"><b>Castillo bajo la luna morada</b><span>Próximamente</span></div>
+      <div class="cap"><b>Dungron</b><span>Próximamente</span></div>
     </article>
-  </div>
-  <div class="wrap intro-block">
-    <p class="intro">Desarrollamos videojuegos e historias pensadas para quedarse en la memoria de quien las juega.</p>
-    <div class="ladder" aria-hidden="true" id="ladder">
-      <span class="rank">E</span><span class="rank">D</span><span class="rank">C</span><span class="rank">B</span><span class="rank">A</span><span class="rank on">S</span><span class="rank top">S+</span>
-    </div>
   </div>
 </div>
 
-<div class="back" data-view="proposito"><div class="wrap"><a href="#inicio">← Volver al inicio</a></div></div>
+<div class="back" data-view="proposito nombre identidad referentes"><div class="wrap"><a href="#inicio">← Volver al inicio</a></div></div>
 <section id="view-proposito" data-view="proposito">
   <div class="wrap two">
     <div>
@@ -209,15 +204,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
   </div>
 </section>
 
-<section class="teaser" data-view="home">
-  <div class="wrap">
-    <h2>Propósito y valores</h2>
-    <p>Conoce la misión, la visión y los tres valores que guían cada experiencia que creamos.</p>
-    <a class="cta" href="#proposito">Ver propósito y valores</a>
-  </div>
-</section>
-
-<section id="nombre" data-view="home">
+<section id="nombre" data-view="nombre">
   <div class="wrap two">
     <div>
       <h2>Por qué S+</h2>
@@ -232,7 +219,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
   </div>
 </section>
 
-<section id="identidad" data-view="home">
+<section id="identidad" data-view="identidad">
   <div class="wrap">
     <h2>Identidad visual</h2>
     <p>El logo se construye a partir de una S+ en cursiva e inclinada. Su diseño es limpio y usa las líneas rectas del + para transmitir calidad y precisión.</p>
@@ -249,7 +236,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
   </div>
 </section>
 
-<section id="referentes" data-view="home">
+<section id="referentes" data-view="referentes">
   <div class="wrap">
     <h2>Dónde nos inspiramos</h2>
     <p>Estudios que han construido mundos y experiencias con identidad propia.</p>
@@ -258,7 +245,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
 </section>
 </main>
 
-<footer>
+<footer data-view="proposito nombre identidad referentes">
   <div class="wrap">
     <span>© 2026 S+ Experiences</span>
     <span>“Leaving stories printed in your mind.”</span>
@@ -272,10 +259,10 @@ footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
 })();
 (function(){
   function route(){
-    var h=location.hash.slice(1), v=h==='proposito'?'proposito':'home';
-    document.querySelectorAll('[data-view]').forEach(function(el){el.hidden=el.dataset.view!==v});
-    var t=h&&h!=='proposito'?document.getElementById(h):null;
-    if(t){t.scrollIntoView()}else{window.scrollTo(0,0)}
+    var h=location.hash.slice(1), v=['proposito','nombre','identidad','referentes'].indexOf(h)>-1?h:'home';
+    document.querySelectorAll('[data-view]').forEach(function(el){el.hidden=el.dataset.view.split(' ').indexOf(v)<0});
+    document.body.classList.toggle('home',v==='home');
+    window.scrollTo(0,0);
   }
   window.addEventListener('hashchange',route);
   route();
