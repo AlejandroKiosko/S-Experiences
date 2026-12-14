@@ -64,6 +64,11 @@ nav a:hover{color:var(--gold)}
 .cap b{display:block;font-family:Montserrat,sans-serif;font-style:italic;font-weight:800;font-size:1.3rem}
 .cap span{font-size:.85rem;opacity:.85}
 @media (prefers-reduced-motion:reduce){.prod,.art,.art img{transition:none}}
+.burger{display:none;flex-direction:column;gap:6px;background:none;border:0;padding:12px 10px;margin-right:-10px;cursor:pointer}
+.burger span{display:block;width:26px;height:2px;background:var(--text);transition:transform .25s ease,opacity .25s ease}
+header.open .burger span:nth-child(1){transform:translateY(8px) rotate(45deg)}
+header.open .burger span:nth-child(2){opacity:0}
+header.open .burger span:nth-child(3){transform:translateY(-8px) rotate(-45deg)}
 .logo-img{display:block;width:min(560px,100%);height:auto}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .ladder{display:flex;gap:.5rem;margin-top:3rem;flex-wrap:wrap}
@@ -106,7 +111,14 @@ footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
   .two,.cols,.type{grid-template-columns:1fr}
   .col{padding:1.4rem 0;border-left:0;border-top:1px solid var(--line)}
   .col:first-child{border-top:0;padding-top:0}
-  nav{gap:1rem}
+  header{border-bottom:0}
+  header::after{content:"";position:absolute;left:0;right:0;top:100%;height:34px;background:linear-gradient(var(--bg),rgba(255,255,255,0));pointer-events:none}
+  header.open::after{display:none}
+  .burger{display:flex}
+  nav{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;padding:.3rem 1.5rem 1rem;background:var(--bg);overflow:visible;font-size:1.1rem;box-shadow:0 22px 24px -14px rgba(0,0,0,.2)}
+  nav a{padding:.9rem 0;border-bottom:1px solid var(--line)}
+  nav a:last-child{border-bottom:0}
+  header.open nav{display:flex}
   .hero{padding-top:0}
   .showcase{flex-direction:column;height:auto;min-height:0}
   .prod,.prod:first-child,.prod:last-child{margin-left:0;height:170px;flex:none;clip-path:none}
@@ -120,13 +132,14 @@ footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
 <header>
   <div class="wrap">
     <a class="brand" href="#inicio" aria-label="S+ Experiences"><img src="img/S%2B%20Experiences%20logo%20Eslogan.png" alt="S+ Experiences" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'mini',innerHTML:'S<sup>+</sup> Experiences'}))"></a>
-    <nav>
+    <nav id="menu">
       <a href="#juegos">Juegos</a>
       <a href="#proposito">Propósito y valores</a>
       <a href="#nombre">Nombre</a>
       <a href="#identidad">Identidad</a>
       <a href="#referentes">Referentes</a>
     </nav>
+    <button class="burger" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
   </div>
 </header>
 
@@ -265,6 +278,11 @@ footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
   }
   window.addEventListener('hashchange',route);
   route();
+  var hd=document.querySelector('header'),bt=document.querySelector('.burger');
+  function setMenu(o){hd.classList.toggle('open',o);bt.setAttribute('aria-expanded',o);bt.setAttribute('aria-label',o?'Cerrar menú':'Abrir menú')}
+  bt.addEventListener('click',function(){setMenu(!hd.classList.contains('open'))});
+  document.querySelectorAll('#menu a').forEach(function(a){a.addEventListener('click',function(){setMenu(false)})});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')setMenu(false)});
 })();
 </script>
 </body>
