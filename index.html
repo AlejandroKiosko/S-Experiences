@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>S+ Experiences</title>
-<meta name="claude:search" content="Página de marca de S+ Experiences, una desarrolladora de videojuegos. La portada muestra solo los títulos de sus juegos en paneles diagonales en blanco y negro que se colorean al pasar el mouse. Desde el menú se abren vistas con misión, visión y valores, el significado del nombre S+, la identidad visual y los referentes. Encabezado oscuro con logo blanco y páginas blancas con acentos dorados.">
+<meta name="claude:search" content="Sitio de S+ Experiences, estudio creativo y desarrolladora de videojuegos. La portada muestra los títulos de sus experiencias en paneles diagonales en blanco y negro que se colorean al pasar el mouse. Secciones: Quiénes somos, Servicios, Proyectos con carrusel y filtros, y Contacto con formulario. Encabezado oscuro con logo blanco y páginas blancas con acentos dorados.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -52,7 +52,7 @@ nav a:hover,nav a:focus-visible{color:#fff;font-weight:700}
 .brand img{display:block;height:54px;width:auto;filter:brightness(0) invert(1)}
 .intro-block{padding-top:3.5rem}
 .intro-block .intro{margin-top:0}
-.showcase{display:flex;height:100vh;height:100svh;min-height:480px;overflow-x:clip;background:#0b0906}
+.showcase{display:flex;height:calc(100vh - var(--hf));height:calc(100svh - var(--hf));min-height:420px;overflow-x:clip;background:#0b0906}
 .prod{position:relative;flex:1 1 0;min-width:0;margin-left:-5vw;color:#fff;cursor:pointer;transition:flex-grow .8s cubic-bezier(.22,.61,.36,1);clip-path:polygon(5vw 0,100% 0,calc(100% - 5vw) 100%,0 100%)}
 .prod:first-child{margin-left:0;clip-path:polygon(0 0,100% 0,calc(100% - 5vw) 100%,0 100%)}
 .prod:last-child{clip-path:polygon(5vw 0,100% 0,100% 100%,0 100%)}
@@ -122,10 +122,65 @@ footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
   nav a:last-child{border-bottom:0}
   header.open nav{display:flex}
   .hero{padding-top:0}
-  .showcase{flex-direction:column;height:100vh;height:100svh;min-height:0}
+  .showcase{flex-direction:column;height:calc(100vh - var(--hf));height:calc(100svh - var(--hf));min-height:0}
   .prod,.prod:first-child,.prod:last-child{margin-left:0;flex:1 1 0;clip-path:none}
   .cap{padding-left:1.4rem}
   .brand img{height:44px}
+}
+
+:root{--hf:56px}
+.homefoot{display:flex;justify-content:space-between;align-items:center;gap:.4rem 1.5rem;height:var(--hf);padding:0 1.5rem;background:#0b0906;color:rgba(255,255,255,.75);font-size:.9rem}
+.homefoot em{font-family:Montserrat,sans-serif;color:#fff}
+.homefoot a{color:#fff;text-decoration:underline;text-underline-offset:3px}
+.homefoot a:hover{font-weight:700}
+nav a.on{color:#fff;font-weight:700}
+.pagehead{padding:3.5rem 0 3rem}
+.pagehead h1{font-size:clamp(2.4rem,7vw,4.5rem);margin-bottom:.8rem}
+.lead{font-size:1.2rem;color:var(--muted);max-width:60ch;margin:0}
+.big-quote{font-family:Montserrat,sans-serif;font-style:italic;font-weight:800;font-size:clamp(1.5rem,4vw,2.4rem);line-height:1.2;color:var(--gold);max-width:24ch}
+.refs{margin-top:1.5rem}
+.traits{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:0 2rem}
+.trait{padding:1.2rem 0;border-top:1px solid var(--line)}
+.trait p{margin:0}
+.svc{display:grid;grid-template-columns:repeat(2,1fr);gap:0 3rem}
+.s-item{padding:1.6rem 0;border-top:1px solid var(--line)}
+.s-item p{margin:0}
+.filters{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:2rem}
+.chip{font:700 .85rem Montserrat,sans-serif;padding:.5rem 1.1rem;border:1px solid var(--line);background:none;color:var(--muted);border-radius:99px;cursor:pointer;transition:background .25s ease,color .25s ease,border-color .25s ease}
+.chip:hover{border-color:var(--gold2);color:var(--text)}
+.chip[aria-pressed="true"]{background:var(--gold2);border-color:var(--gold2);color:var(--on-gold)}
+.track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.track::-webkit-scrollbar{display:none}
+.slide{flex:0 0 100%;scroll-snap-align:start;display:grid;grid-template-columns:1.3fr 1fr;gap:2.5rem;align-items:center}
+.shot{aspect-ratio:16/10;border-radius:6px;overflow:hidden;background:linear-gradient(160deg,var(--sand),var(--amber))}
+.shot img{display:block;width:100%;height:100%;object-fit:cover}
+.slide h2{margin-bottom:.6rem}
+.tags{display:flex;gap:.4rem;flex-wrap:wrap;margin-bottom:1rem}
+.tags span{font:700 .75rem Montserrat,sans-serif;padding:.25rem .75rem;border:1px solid var(--gold2);color:var(--gold);border-radius:99px}
+.facts{list-style:none;margin:1rem 0 0;padding:0;font-size:.95rem;color:var(--muted)}
+.facts li{padding:.5rem 0;border-top:1px solid var(--line)}
+.facts b{color:var(--text);font-family:Montserrat,sans-serif}
+.empty{padding:2rem 0;color:var(--muted)}
+.ctrl{display:flex;align-items:center;gap:1rem;margin-top:1.8rem}
+.arrow{width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:none;color:var(--text);font-size:1.2rem;cursor:pointer;transition:background .25s ease,border-color .25s ease}
+.arrow:hover{background:var(--gold2);border-color:var(--gold2);color:var(--on-gold)}
+.count{font-family:Montserrat,sans-serif;font-weight:700;color:var(--muted)}
+.contact-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:3rem}
+.cform{display:grid;gap:1rem}
+.cform label{display:grid;gap:.35rem;font:700 .85rem Montserrat,sans-serif}
+.cform input,.cform select,.cform textarea{font:400 1rem Candara,Montserrat,sans-serif;padding:.75rem .9rem;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--text)}
+.cform input:focus,.cform select:focus,.cform textarea:focus{outline:2px solid var(--gold2);outline-offset:1px}
+.send{justify-self:start;padding:.85rem 1.6rem;border:0;border-radius:4px;background:var(--gold2);color:var(--on-gold);font:700 .95rem Montserrat,sans-serif;font-style:italic;cursor:pointer}
+.send:hover{filter:brightness(1.08)}
+.note{margin:0;font-size:.9rem;color:var(--muted)}
+.social{list-style:none;margin:0;padding:0}
+.social li{padding:.4rem 0}
+.social a,#mail{color:var(--gold);text-underline-offset:3px}
+@media (max-width:760px){
+  :root{--hf:84px}
+  .homefoot{flex-direction:column;align-items:flex-start;justify-content:center}
+  .slide,.svc,.contact-grid{grid-template-columns:1fr}
+  .slide{gap:1.2rem}
 }
 </style>
 </head>
@@ -135,11 +190,10 @@ footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
   <div class="wrap">
     <a class="brand" href="#inicio" aria-label="S+ Experiences"><img src="img/S%2B%20Experiences%20logo%20Eslogan.png" alt="S+ Experiences" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'mini',innerHTML:'S<sup>+</sup> Experiences'}))"></a>
     <nav id="menu">
-      <a href="#juegos">Juegos</a>
-      <a href="#proposito">Propósito y valores</a>
-      <a href="#nombre">Nombre</a>
-      <a href="#identidad">Identidad</a>
-      <a href="#referentes">Referentes</a>
+      <a href="#quienes-somos">Quiénes somos</a>
+      <a href="#servicios">Servicios</a>
+      <a href="#proyectos">Proyectos</a>
+      <a href="#contacto">Contacto</a>
     </nav>
     <button class="burger" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
   </div>
@@ -149,103 +203,257 @@ footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
 <div class="hero" id="inicio" data-view="home">
   <h1 class="sr">S+ Experiences</h1>
   <div class="showcase" id="juegos">
-    <article class="prod" tabindex="0">
+    <article class="prod" tabindex="0" role="link">
       <div class="art"><img src="img/Castillo%20G%C3%B3tico%20Bajo%20la%20Luna%20Carmes%C3%AD.png" alt="" onerror="this.style.display='none'"></div>
       <div class="cap"><b>Crimsontree</b><span>Próximamente</span></div>
     </article>
-    <article class="prod" tabindex="0">
+    <article class="prod" tabindex="0" role="link">
       <div class="art"><img src="img/Callej%C3%B3n%20cyberpunk%20bajo%20un%20cielo%20rojo.png" alt="" onerror="this.style.display='none'"></div>
       <div class="cap"><b>Street alone</b><span>Próximamente</span></div>
     </article>
-    <article class="prod" tabindex="0">
+    <article class="prod" tabindex="0" role="link">
       <div class="art"><img src="img/Diner%20retro%20bajo%20ne%C3%B3n%20p%C3%BArpura.png" alt="" onerror="this.style.display='none'"></div>
       <div class="cap"><b>Here at once</b><span>Próximamente</span></div>
     </article>
-    <article class="prod" tabindex="0">
+    <article class="prod" tabindex="0" role="link">
       <div class="art"><img src="img/Castillo%20g%C3%B3tico%20bajo%20la%20luna%20morada.png" alt="" onerror="this.style.display='none'"></div>
       <div class="cap"><b>Dungron</b><span>Próximamente</span></div>
     </article>
   </div>
 </div>
+<div class="homefoot" data-view="home">
+  <span><em>“Leaving stories printed in your mind.”</em></span>
+  <span>Explora nuestros <a href="#proyectos">proyectos</a> o <a href="#contacto">contacta con el estudio</a>.</span>
+</div>
 
-<div class="back" data-view="proposito nombre identidad referentes"><div class="wrap"><a href="#inicio">← Volver al inicio</a></div></div>
-<section id="view-proposito" data-view="proposito">
+<!-- QUIÉNES SOMOS -->
+<section class="pagehead" data-view="quienes-somos">
+  <div class="wrap"><h1>Quiénes somos</h1><p class="lead">Un estudio creativo de experiencias hechas para dejar huella.</p></div>
+</section>
+<section data-view="quienes-somos">
+  <div class="wrap two">
+    <div><h2>¿Qué es S+ Experiences?</h2></div>
+    <div>
+      <p>S+ Experiences es una marca y estudio creativo dedicado al desarrollo de videojuegos y de experiencias audiovisuales e interactivas. Su propósito es crear historias que desafíen los estándares establecidos en la industria, apostando por la innovación y la experimentación.</p>
+      <p>Cada propuesta busca que el usuario se sumerja por completo: ningún aspecto de su desarrollo debe desconectarlo de la experiencia.</p>
+    </div>
+  </div>
+</section>
+<section data-view="quienes-somos">
+  <div class="wrap two">
+    <div><h2>Historia y origen del proyecto</h2></div>
+    <div>
+      <p>S+ Experiences nace de la admiración por los estudios que han construido mundos con identidad propia. Sony Interactive Entertainment, FromSoftware, Game Freak y Mojang Studios son sus principales referentes: compañías que demuestran que una experiencia bien cuidada puede quedarse en la memoria de quien la vive.</p>
+      <p>De esa inspiración surge la idea de crear una marca que no se limite a producir videojuegos, sino que cuide cada detalle para generar vínculos emocionales con su público. El nombre, la identidad y el tono de la marca se construyeron alrededor de esa ambición.</p>
+      <div class="refs"><span>Sony Interactive Entertainment</span><span>FromSoftware</span><span>Game Freak</span><span>Mojang Studios</span></div>
+    </div>
+  </div>
+</section>
+<section data-view="quienes-somos">
+  <div class="wrap two">
+    <div><h2>Concepto y propósito del estudio creativo</h2></div>
+    <div>
+      <p>El concepto del estudio es unir historia, mundo y experiencia en una sola propuesta. A través de la creación de historias, mundos y experiencias, S+ busca trascender los límites del entretenimiento convencional.</p>
+      <p>Su propósito es ofrecer experiencias que se alejen de lo convencional y presenten propuestas nunca antes vistas, explorando sin limitaciones nuevas posibilidades creativas.</p>
+    </div>
+  </div>
+</section>
+<section data-view="quienes-somos">
   <div class="wrap two">
     <div>
       <h2>Misión</h2>
-      <p>S+ Experiences ofrece experiencias que dejan una huella en el usuario. Su propósito es crear y desarrollar historias que desafíen los estándares de la industria, apostando por la innovación y la experimentación.</p>
-      <p>Cada producto mantiene un alto nivel de calidad, y ningún aspecto de su desarrollo debe desconectar al usuario de la experiencia. El resultado buscado es un impacto memorable que permanezca en la mente de quienes interactúan con él.</p>
+      <p>S+ Experiences busca ofrecer experiencias que dejen una huella en el usuario. Su propósito es crear y desarrollar historias que desafíen los estándares de la industria, manteniendo un alto nivel de calidad para generar un impacto memorable que permanezca en la mente de quienes interactúan con sus productos.</p>
     </div>
     <div>
       <h2>Visión</h2>
-      <p>Conectar profundamente con el público y proponer una nueva forma de entender y percibir la interacción audiovisual. A través de historias, mundos y experiencias, la marca busca ir más allá del entretenimiento convencional y generar vínculos emocionales que permitan sumergirse en cada propuesta.</p>
-      <p>Esas experiencias no se limitan al momento de jugar: dejan una huella duradera en quienes las viven.</p>
+      <p>Conectar profundamente con su público y proponer una nueva forma de entender y percibir la interacción audiovisual. A través de historias, mundos y experiencias, busca generar vínculos emocionales que dejen una huella duradera en quienes las viven.</p>
     </div>
   </div>
 </section>
-
-<section id="view-valores" data-view="proposito">
+<section data-view="quienes-somos">
   <div class="wrap">
-    <h2>Lo que nos guía</h2>
+    <h2>Filosofía y valores</h2>
     <div class="cols">
-      <div class="col">
-        <h3>Empatía</h3>
-        <p>Entendemos a fondo al público: sus intereses, necesidades y expectativas. Rompemos las barreras tradicionales entre marca y consumidor y construimos una relación cercana, abierta a la retroalimentación. Así, las experiencias evolucionan con las opiniones de quienes las juegan.</p>
-      </div>
-      <div class="col">
-        <h3>Originalidad</h3>
-        <p>No buscamos solo innovar, sino explorar los límites de la creatividad. Ofrecemos experiencias que se alejan de lo convencional y proponen cosas nunca vistas, experimentando sin limitaciones hasta llegar a territorios que desafían lo concebido en la industria.</p>
-      </div>
-      <div class="col">
-        <h3>Calidad</h3>
-        <p>Cumplimos altos estándares en cada experiencia, con productos a la altura de dejar una huella significativa. Cada detalle contribuye a una experiencia sólida, coherente y memorable, sin comprometer la conexión del jugador con el juego.</p>
-      </div>
+      <div class="col"><h3>Empatía</h3><p>Entendemos a fondo al público: sus intereses, necesidades y expectativas. Rompemos las barreras entre marca y consumidor y escuchamos la retroalimentación para que las experiencias evolucionen con quienes las juegan.</p></div>
+      <div class="col"><h3>Originalidad</h3><p>No buscamos solo innovar, sino explorar los límites de la creatividad. Ofrecemos experiencias que se alejan de lo convencional y proponen cosas nunca vistas, experimentando sin limitaciones.</p></div>
+      <div class="col"><h3>Calidad</h3><p>Cumplimos altos estándares en cada experiencia. Cada detalle contribuye a una propuesta sólida, coherente y memorable, sin comprometer la conexión del usuario con el producto.</p></div>
     </div>
   </div>
 </section>
-
-<section id="nombre" data-view="nombre">
+<section data-view="quienes-somos">
+  <div class="wrap">
+    <h2>Personalidad de marca</h2>
+    <div class="traits">
+      <div class="trait"><h3>Innovadora</h3><p>Apuesta por nuevas ideas y por desafiar lo establecido en la industria.</p></div>
+      <div class="trait"><h3>Creativa</h3><p>Explora los límites de la creatividad y construye historias y mundos propios.</p></div>
+      <div class="trait"><h3>Experimental</h3><p>Prueba sin limitaciones y llega a territorios que antes no se habían visto.</p></div>
+      <div class="trait"><h3>Cercana</h3><p>Escucha a su público y mantiene un tono abierto, empático y accesible.</p></div>
+      <div class="trait"><h3>Exigente</h3><p>Sostiene altos estándares de calidad en cada detalle de la experiencia.</p></div>
+    </div>
+    <p style="margin-top:2rem">Su tono de voz combina profesionalismo y cercanía: transmite calidad y confianza sin perder una actitud empática y comprensiva.</p>
+  </div>
+</section>
+<section data-view="quienes-somos">
   <div class="wrap two">
     <div>
-      <h2>Por qué S+</h2>
+      <h2>Significado del nombre S+</h2>
       <p>El nombre nace de los sistemas de calificación japoneses, popularizados por el manga, los videojuegos y otros productos culturales. En ellos, la categoría S representa un nivel de excelencia y S+ simboliza un rango superior.</p>
       <p>La marca adopta ese concepto para expresar su compromiso con la calidad, la innovación y la creación de experiencias que superen los estándares de excelencia.</p>
     </div>
+    <div><div class="scale" aria-hidden="true"><span>C</span><span>B</span><span>A</span><span class="s">S</span><span class="sp">S+</span></div></div>
+  </div>
+</section>
+<section data-view="quienes-somos">
+  <div class="wrap">
+    <h2>Tagline</h2>
+    <p class="big-quote">“Leaving stories printed in your mind.”</p>
+    <p>El tagline refleja la misión de la marca: dejar una huella en el consumidor a través de experiencias e historias memorables que permanezcan grabadas en sus recuerdos y despierten emociones, sensaciones o reflexiones.</p>
+  </div>
+</section>
+
+<!-- SERVICIOS -->
+<section class="pagehead" data-view="servicios">
+  <div class="wrap"><h1>Servicios</h1><p class="lead">S+ Experiences construye marcas y experiencias: desde la identidad y la narrativa hasta el diseño interactivo y audiovisual.</p></div>
+</section>
+<section data-view="servicios">
+  <div class="wrap">
+    <div class="svc">
+      <div class="s-item"><h3>Branding</h3><p>Construcción estratégica de marcas mediante identidad, posicionamiento y comunicación.</p></div>
+      <div class="s-item"><h3>Identidad visual y verbal</h3><p>Desarrollo de sistemas gráficos y comunicativos que dan a cada marca un rostro y una voz propios.</p></div>
+      <div class="s-item"><h3>Experiencias audiovisuales</h3><p>Diseño y desarrollo de experiencias audiovisuales pensadas para emocionar y permanecer en la memoria.</p></div>
+      <div class="s-item"><h3>Experiencias interactivas</h3><p>Diseño de experiencias en las que el usuario participa, explora y se sumerge en la historia.</p></div>
+      <div class="s-item"><h3>Mundos y universos creativos</h3><p>Desarrollo conceptual y narrativo de mundos, personajes y universos con identidad propia.</p></div>
+      <div class="s-item"><h3>Productos digitales y UX</h3><p>Diseño de productos digitales y de experiencias de usuario claras, coherentes y memorables.</p></div>
+      <div class="s-item"><h3>Dirección de arte</h3><p>Dirección de arte y exploración visual para definir el estilo y la atmósfera de cada proyecto.</p></div>
+      <div class="s-item"><h3>Comunicación gráfica</h3><p>Comunicación y aplicaciones gráficas adaptadas a diferentes plataformas y formatos.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- PROYECTOS -->
+<section class="pagehead" data-view="proyectos">
+  <div class="wrap"><h1>Proyectos</h1><p class="lead">Galería de las experiencias que estamos desarrollando.</p></div>
+</section>
+<section data-view="proyectos">
+  <div class="wrap">
+    <div class="filters" role="group" aria-label="Filtrar por categoría">
+      <button class="chip" type="button" data-cat="todos" aria-pressed="true">Todos</button>
+      <button class="chip" type="button" data-cat="branding" aria-pressed="false">Branding</button>
+      <button class="chip" type="button" data-cat="diseno" aria-pressed="false">Diseño</button>
+      <button class="chip" type="button" data-cat="audiovisual" aria-pressed="false">Audiovisual</button>
+      <button class="chip" type="button" data-cat="interactivo" aria-pressed="false">Interactivo</button>
+    </div>
+    <div class="carousel">
+      <div class="track" id="track">
+      <article class="slide" data-cats="interactivo audiovisual">
+        <div class="shot"><img src="img/Castillo%20G%C3%B3tico%20Bajo%20la%20Luna%20Carmes%C3%AD.png" alt="Crimsontree: castillo gótico bajo una luna carmesí" onerror="this.style.display='none'"></div>
+        <div>
+          <h2>Crimsontree</h2>
+          <div class="tags"><span>Interactivo</span><span>Audiovisual</span></div>
+          <p>Exploración visual y narrativa de un mundo propio: castillo gótico bajo una luna carmesí.</p>
+          <ul class="facts">
+            <li><b>Proyecto</b> · Crimsontree</li>
+            <li><b>Estado</b> · Próximamente</li>
+            <li><b>Contenido</b> · Concepto, identidad visual y narrativa, aplicaciones, piezas finales y material interactivo en preparación.</li>
+          </ul>
+        </div>
+      </article>
+      <article class="slide" data-cats="interactivo audiovisual">
+        <div class="shot"><img src="img/Callej%C3%B3n%20cyberpunk%20bajo%20un%20cielo%20rojo.png" alt="Street alone: callejón cyberpunk bajo un cielo rojo" onerror="this.style.display='none'"></div>
+        <div>
+          <h2>Street alone</h2>
+          <div class="tags"><span>Interactivo</span><span>Audiovisual</span></div>
+          <p>Exploración visual y narrativa de un mundo propio: callejón cyberpunk bajo un cielo rojo.</p>
+          <ul class="facts">
+            <li><b>Proyecto</b> · Street alone</li>
+            <li><b>Estado</b> · Próximamente</li>
+            <li><b>Contenido</b> · Concepto, identidad visual y narrativa, aplicaciones, piezas finales y material interactivo en preparación.</li>
+          </ul>
+        </div>
+      </article>
+      <article class="slide" data-cats="interactivo audiovisual">
+        <div class="shot"><img src="img/Diner%20retro%20bajo%20ne%C3%B3n%20p%C3%BArpura.png" alt="Here at once: diner retro bajo neón púrpura" onerror="this.style.display='none'"></div>
+        <div>
+          <h2>Here at once</h2>
+          <div class="tags"><span>Interactivo</span><span>Audiovisual</span></div>
+          <p>Exploración visual y narrativa de un mundo propio: diner retro bajo neón púrpura.</p>
+          <ul class="facts">
+            <li><b>Proyecto</b> · Here at once</li>
+            <li><b>Estado</b> · Próximamente</li>
+            <li><b>Contenido</b> · Concepto, identidad visual y narrativa, aplicaciones, piezas finales y material interactivo en preparación.</li>
+          </ul>
+        </div>
+      </article>
+      <article class="slide" data-cats="interactivo audiovisual">
+        <div class="shot"><img src="img/Castillo%20g%C3%B3tico%20bajo%20la%20luna%20morada.png" alt="Dungron: castillo gótico bajo una luna morada" onerror="this.style.display='none'"></div>
+        <div>
+          <h2>Dungron</h2>
+          <div class="tags"><span>Interactivo</span><span>Audiovisual</span></div>
+          <p>Exploración visual y narrativa de un mundo propio: castillo gótico bajo una luna morada.</p>
+          <ul class="facts">
+            <li><b>Proyecto</b> · Dungron</li>
+            <li><b>Estado</b> · Próximamente</li>
+            <li><b>Contenido</b> · Concepto, identidad visual y narrativa, aplicaciones, piezas finales y material interactivo en preparación.</li>
+          </ul>
+        </div>
+      </article>
+      </div>
+      <p class="empty" id="empty" hidden>Aún no hay proyectos en esta categoría.</p>
+      <div class="ctrl">
+        <button class="arrow" type="button" id="prev" aria-label="Proyecto anterior">←</button>
+        <span class="count" id="count">1 / 4</span>
+        <button class="arrow" type="button" id="next" aria-label="Proyecto siguiente">→</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACTO -->
+<section class="pagehead" data-view="contacto">
+  <div class="wrap"><h1>Contacto</h1><p class="lead">¿Tienes una idea o un proyecto? Cuéntanos y exploremos juntos cómo convertirlo en una experiencia memorable.</p></div>
+</section>
+<section data-view="contacto">
+  <div class="wrap contact-grid">
+    <form id="cform" class="cform">
+      <label>Nombre<input name="nombre" required autocomplete="name"></label>
+      <label>Correo electrónico<input type="email" name="correo" required autocomplete="email"></label>
+      <label>Nombre del proyecto<input name="proyecto"></label>
+      <label>Tipo de servicio solicitado
+        <select name="servicio" required>
+          <option value="">Selecciona una opción</option>
+          <option>Branding</option>
+          <option>Identidad visual y verbal</option>
+          <option>Experiencias audiovisuales</option>
+          <option>Experiencias interactivas</option>
+          <option>Mundos y universos creativos</option>
+          <option>Productos digitales y UX</option>
+          <option>Dirección de arte</option>
+          <option>Comunicación gráfica</option>
+        </select>
+      </label>
+      <label>Descripción de la idea o propuesta<textarea name="idea" rows="5" required></textarea></label>
+      <button class="send" type="submit">Enviar mensaje</button>
+      <p class="note" id="cnote" role="status"></p>
+    </form>
     <div>
-      <h3>Cómo hablamos</h3>
-      <p>Combinamos profesionalismo y cercanía. Transmitimos calidad y confianza sin perder una actitud empática, comprensiva y accesible, para que no haya barreras entre la marca y su público.</p>
-      <div class="scale" aria-hidden="true"><span>C</span><span>B</span><span>A</span><span class="s">S</span><span class="sp">S+</span></div>
+      <h3>Correo del estudio</h3>
+      <p><a id="mail" href="#">correo</a></p>
+      <h3 style="margin-top:1.8rem">Redes y plataformas creativas</h3>
+      <ul class="social">
+        <li><a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a></li>
+        <li><a href="https://www.youtube.com/" target="_blank" rel="noopener">YouTube</a></li>
+        <li><a href="https://www.behance.net/" target="_blank" rel="noopener">Behance</a></li>
+        <li><a href="https://www.artstation.com/" target="_blank" rel="noopener">ArtStation</a></li>
+      </ul>
     </div>
   </div>
 </section>
-
-<section id="identidad" data-view="identidad">
-  <div class="wrap">
-    <h2>Identidad visual</h2>
-    <p>El logo se construye a partir de una S+ en cursiva e inclinada. Su diseño es limpio y usa las líneas rectas del + para transmitir calidad y precisión.</p>
-    <div class="swatches" role="list">
-      <div class="sw" role="listitem" style="background:#DCC99A">#DCC99A</div>
-      <div class="sw" role="listitem" style="background:#C9A04A">#C9A04A</div>
-      <div class="sw" role="listitem" style="background:#C0832F">#C0832F</div>
-      <div class="sw" role="listitem" style="background:#BFA07A">#BFA07A</div>
-    </div>
-    <div class="type">
-      <div class="spec"><b style="font-family:Candara,Montserrat,sans-serif;font-style:italic">Candara</b><small>Títulos y logotipo de la marca.</small></div>
-      <div class="spec"><b style="font-family:Montserrat,sans-serif">Montserrat</b><small>Textos de apoyo y comunicación.</small></div>
-    </div>
-  </div>
-</section>
-
-<section id="referentes" data-view="referentes">
-  <div class="wrap">
-    <h2>Dónde nos inspiramos</h2>
-    <p>Estudios que han construido mundos y experiencias con identidad propia.</p>
-    <div class="refs"><span>Sony Interactive Entertainment</span><span>FromSoftware</span><span>Game Freak</span><span>Mojang Studios</span></div>
-  </div>
+<section data-view="contacto">
+  <div class="wrap"><p class="big-quote">Let’s create something extraordinary.</p></div>
 </section>
 </main>
 
-<footer data-view="proposito nombre identidad referentes">
+<footer data-view="quienes-somos servicios proyectos contacto">
   <div class="wrap">
     <span>© 2026 S+ Experiences</span>
     <span>“Leaving stories printed in your mind.”</span>
@@ -254,24 +462,61 @@ footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
 
 <script>
 (function(){
-  var r=document.querySelectorAll('#ladder .rank');
-  r.forEach(function(el,i){el.style.animationDelay=(0.25+i*0.22)+'s'});
-})();
-(function(){
+  var VIEWS=['quienes-somos','servicios','proyectos','contacto'];
+  var EMAIL='tucorreo@ejemplo.com';
+  var start=null;
+  var hd=document.querySelector('header'),bt=document.querySelector('.burger');
+  var track=document.getElementById('track'),count=document.getElementById('count'),empty=document.getElementById('empty');
+  var slides=[].slice.call(document.querySelectorAll('.slide')),chips=[].slice.call(document.querySelectorAll('.chip'));
+  function visible(){return slides.filter(function(x){return !x.hidden})}
+  function upd(){var n=visible().length,w=track.clientWidth||1;count.textContent=n?(Math.round(track.scrollLeft/w)+1)+' / '+n:'0 / 0'}
+  function setFilter(c){
+    chips.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.cat===c)});
+    slides.forEach(function(x){x.hidden=!(c==='todos'||x.dataset.cats.split(' ').indexOf(c)>-1)});
+    empty.hidden=visible().length>0;track.scrollTo({left:0,behavior:'instant'});upd();
+  }
+  chips.forEach(function(b){b.addEventListener('click',function(){setFilter(b.dataset.cat)})});
+  document.getElementById('prev').addEventListener('click',function(){track.scrollBy({left:-track.clientWidth,behavior:'smooth'})});
+  document.getElementById('next').addEventListener('click',function(){track.scrollBy({left:track.clientWidth,behavior:'smooth'})});
+  track.addEventListener('scroll',upd);
+  window.addEventListener('resize',upd);
+
   function route(){
-    var h=location.hash.slice(1), v=['proposito','nombre','identidad','referentes'].indexOf(h)>-1?h:'home';
+    var h=location.hash.slice(1),v=VIEWS.indexOf(h)>-1?h:'home';
     document.querySelectorAll('[data-view]').forEach(function(el){el.hidden=el.dataset.view.split(' ').indexOf(v)<0});
     document.body.classList.toggle('home',v==='home');
+    document.querySelectorAll('#menu a').forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#'+h)});
     window.scrollTo(0,0);
+    if(v==='proyectos'){
+      if(start!==null){setFilter('todos');track.scrollTo({left:start*track.clientWidth,behavior:'instant'});start=null}
+      upd();
+    }
   }
   window.addEventListener('hashchange',route);
-  route();
-  document.querySelectorAll('#menu a').forEach(function(a){a.dataset.t=a.textContent});
-  var hd=document.querySelector('header'),bt=document.querySelector('.burger');
+
+  [].forEach.call(document.querySelectorAll('.prod'),function(p,i){
+    function go(){start=i;location.hash='proyectos'}
+    p.addEventListener('click',go);
+    p.addEventListener('keydown',function(e){if(e.key==='Enter')go()});
+  });
+
   function setMenu(o){hd.classList.toggle('open',o);bt.setAttribute('aria-expanded',o);bt.setAttribute('aria-label',o?'Cerrar menú':'Abrir menú')}
+  document.querySelectorAll('#menu a').forEach(function(a){a.dataset.t=a.textContent;a.addEventListener('click',function(){setMenu(false)})});
   bt.addEventListener('click',function(){setMenu(!hd.classList.contains('open'))});
-  document.querySelectorAll('#menu a').forEach(function(a){a.addEventListener('click',function(){setMenu(false)})});
   document.addEventListener('keydown',function(e){if(e.key==='Escape')setMenu(false)});
+
+  var mail=document.getElementById('mail');mail.textContent=EMAIL;mail.href='mailto:'+EMAIL;
+  var form=document.getElementById('cform'),note=document.getElementById('cnote');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var f=new FormData(form);
+    var body='Nombre: '+f.get('nombre')+'\nCorreo: '+f.get('correo')+'\nProyecto: '+(f.get('proyecto')||'-')+'\nServicio: '+f.get('servicio')+'\n\n'+f.get('idea');
+    var subj='Nuevo proyecto: '+(f.get('proyecto')||f.get('nombre'));
+    location.href='mailto:'+EMAIL+'?subject='+encodeURIComponent(subj)+'&body='+encodeURIComponent(body);
+    note.textContent='Se abrirá tu aplicación de correo con el mensaje listo para enviar.';
+  });
+
+  route();
 })();
 </script>
 </body>
