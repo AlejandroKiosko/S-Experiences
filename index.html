@@ -182,6 +182,23 @@ nav a.on{color:#fff;font-weight:700}
   .slide,.svc,.contact-grid{grid-template-columns:1fr}
   .slide{gap:1.2rem}
 }
+
+.product{padding:1rem 0 4rem}
+.ptitle{font-style:normal;font-weight:400;text-transform:uppercase;font-size:2.2rem;margin:1.5rem 0 2.5rem}
+.pinfo{display:grid;grid-template-columns:240px 1fr;gap:3rem;align-items:start}
+.pcover{width:100%;aspect-ratio:3/4;object-fit:cover}
+.pinfo h2{font-size:1.5rem}
+dl{display:grid;grid-template-columns:max-content 1fr;gap:.6rem 2rem;color:var(--muted)}
+dd{margin:0}
+.official{display:block;max-width:300px;text-align:center;padding:1.1rem;border:1px solid var(--muted);text-decoration:none}
+.product hr{border:0;border-top:1px solid var(--muted);margin:3rem 0 2rem}
+.gal{margin-top:2.5rem}
+.big{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
+.thumbs{display:flex;justify-content:center;gap:.6rem;margin-top:.8rem}
+.thumb{width:150px;padding:0;border:2px solid transparent;background:none;cursor:pointer}
+.thumb[aria-pressed="true"]{border-color:var(--gold)}
+.thumb img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
+@media (max-width:760px){.pinfo{grid-template-columns:1fr}.pcover{max-width:240px}}
 </style>
 </head>
 <body class="home">
@@ -352,7 +369,7 @@ nav a.on{color:#fff;font-weight:700}
           <div class="tags"><span>Interactivo</span><span>Audiovisual</span></div>
           <p>Exploración visual y narrativa de un mundo propio: castillo gótico bajo una luna carmesí.</p>
           <ul class="facts">
-            <li><b>Proyecto</b> · Crimsontree</li>
+            <li><a href="#crimsontree">Ver la página de Crimsontree →</a></li>
             <li><b>Estado</b> · Próximamente</li>
             <li><b>Contenido</b> · Concepto, identidad visual y narrativa, aplicaciones, piezas finales y material interactivo en preparación.</li>
           </ul>
@@ -365,7 +382,7 @@ nav a.on{color:#fff;font-weight:700}
           <div class="tags"><span>Interactivo</span><span>Audiovisual</span></div>
           <p>Exploración visual y narrativa de un mundo propio: callejón cyberpunk bajo un cielo rojo.</p>
           <ul class="facts">
-            <li><b>Proyecto</b> · Street alone</li>
+            <li><a href="#street-alone">Ver la página de Street alone →</a></li>
             <li><b>Estado</b> · Próximamente</li>
             <li><b>Contenido</b> · Concepto, identidad visual y narrativa, aplicaciones, piezas finales y material interactivo en preparación.</li>
           </ul>
@@ -378,7 +395,7 @@ nav a.on{color:#fff;font-weight:700}
           <div class="tags"><span>Interactivo</span><span>Audiovisual</span></div>
           <p>Exploración visual y narrativa de un mundo propio: diner retro bajo neón púrpura.</p>
           <ul class="facts">
-            <li><b>Proyecto</b> · Here at once</li>
+            <li><a href="#here-at-once">Ver la página de Here at once →</a></li>
             <li><b>Estado</b> · Próximamente</li>
             <li><b>Contenido</b> · Concepto, identidad visual y narrativa, aplicaciones, piezas finales y material interactivo en preparación.</li>
           </ul>
@@ -391,7 +408,7 @@ nav a.on{color:#fff;font-weight:700}
           <div class="tags"><span>Interactivo</span><span>Audiovisual</span></div>
           <p>Exploración visual y narrativa de un mundo propio: castillo gótico bajo una luna morada.</p>
           <ul class="facts">
-            <li><b>Proyecto</b> · Dungron</li>
+            <li><a href="#dungron">Ver la página de Dungron →</a></li>
             <li><b>Estado</b> · Próximamente</li>
             <li><b>Contenido</b> · Concepto, identidad visual y narrativa, aplicaciones, piezas finales y material interactivo en preparación.</li>
           </ul>
@@ -451,9 +468,113 @@ nav a.on{color:#fff;font-weight:700}
 <section data-view="contacto">
   <div class="wrap"><p class="big-quote">Let’s create something extraordinary.</p></div>
 </section>
+
+<section class="product" data-view="crimsontree">
+  <div class="wrap">
+    <p class="back"><a href="#proyectos">← Proyectos</a></p>
+    <h1 class="ptitle">Proyectos</h1>
+    <div class="pinfo">
+      <img class="pcover" src="img/Castillo%20G%C3%B3tico%20Bajo%20la%20Luna%20Carmes%C3%AD.png" alt="Portada de Crimsontree">
+      <div>
+        <h2>Crimsontree</h2>
+        <dl>
+          <dt>Género</dt><dd>Por definir</dd>
+          <dt>Plataforma</dt><dd>Por definir</dd>
+          <dt>Jugadores</dt><dd>Por definir</dd>
+          <dt>Fecha de lanzamiento</dt><dd>Próximamente</dd>
+        </dl>
+        <a class="official" href="#contacto">» Contacta con el estudio</a>
+      </div>
+    </div>
+    <hr>
+    <h3>■ Resumen</h3>
+    <p>Crimsontree es una experiencia de S+ Experiences actualmente en desarrollo: exploración visual y narrativa de un mundo propio, castillo gótico bajo una luna carmesí.</p>
+    <h3 class="gal">■ Imágenes</h3>
+    <img class="big" src="img/Caballero%20bajo%20la%20luna%20roja.png" alt="Imagen de Crimsontree">
+    <div class="thumbs"><button type="button" class="thumb" aria-pressed="true" aria-label="Imagen 1 de Crimsontree"><img src="img/Caballero%20bajo%20la%20luna%20roja.png" alt="Caballero bajo la luna roja"></button><button type="button" class="thumb" aria-pressed="false" aria-label="Imagen 2 de Crimsontree"><img src="img/Caballero%20ante%20el%20castillo%20carmes%C3%AD.png" alt="Caballero ante el castillo carmesí"></button><button type="button" class="thumb" aria-pressed="false" aria-label="Imagen 3 de Crimsontree"><img src="img/Castillo%20G%C3%B3tico%20Bajo%20la%20Luna%20Carmes%C3%AD.png" alt="Castillo Gótico Bajo la Luna Carmesí"></button></div>
+  </div>
+</section>
+
+<section class="product" data-view="street-alone">
+  <div class="wrap">
+    <p class="back"><a href="#proyectos">← Proyectos</a></p>
+    <h1 class="ptitle">Proyectos</h1>
+    <div class="pinfo">
+      <img class="pcover" src="img/Callej%C3%B3n%20cyberpunk%20bajo%20un%20cielo%20rojo.png" alt="Portada de Street alone">
+      <div>
+        <h2>Street alone</h2>
+        <dl>
+          <dt>Género</dt><dd>Por definir</dd>
+          <dt>Plataforma</dt><dd>Por definir</dd>
+          <dt>Jugadores</dt><dd>Por definir</dd>
+          <dt>Fecha de lanzamiento</dt><dd>Próximamente</dd>
+        </dl>
+        <a class="official" href="#contacto">» Contacta con el estudio</a>
+      </div>
+    </div>
+    <hr>
+    <h3>■ Resumen</h3>
+    <p>Street alone es una experiencia de S+ Experiences actualmente en desarrollo: exploración visual y narrativa de un mundo propio, callejón cyberpunk bajo un cielo rojo.</p>
+    <h3 class="gal">■ Imágenes</h3>
+    <img class="big" src="img/Callej%C3%B3n%20cyberpunk%20bajo%20un%20cielo%20rojo.png" alt="Imagen de Street alone">
+    <div class="thumbs"><button type="button" class="thumb" aria-pressed="true" aria-label="Imagen 1 de Street alone"><img src="img/Callej%C3%B3n%20cyberpunk%20bajo%20un%20cielo%20rojo.png" alt="Callejón cyberpunk bajo un cielo rojo"></button></div>
+  </div>
+</section>
+
+<section class="product" data-view="here-at-once">
+  <div class="wrap">
+    <p class="back"><a href="#proyectos">← Proyectos</a></p>
+    <h1 class="ptitle">Proyectos</h1>
+    <div class="pinfo">
+      <img class="pcover" src="img/Diner%20retro%20bajo%20ne%C3%B3n%20p%C3%BArpura.png" alt="Portada de Here at once">
+      <div>
+        <h2>Here at once</h2>
+        <dl>
+          <dt>Género</dt><dd>Por definir</dd>
+          <dt>Plataforma</dt><dd>Por definir</dd>
+          <dt>Jugadores</dt><dd>Por definir</dd>
+          <dt>Fecha de lanzamiento</dt><dd>Próximamente</dd>
+        </dl>
+        <a class="official" href="#contacto">» Contacta con el estudio</a>
+      </div>
+    </div>
+    <hr>
+    <h3>■ Resumen</h3>
+    <p>Here at once es una experiencia de S+ Experiences actualmente en desarrollo: exploración visual y narrativa de un mundo propio, diner retro bajo neón púrpura.</p>
+    <h3 class="gal">■ Imágenes</h3>
+    <img class="big" src="img/Diner%20ne%C3%B3n%20bajo%20la%20lluvia.png" alt="Imagen de Here at once">
+    <div class="thumbs"><button type="button" class="thumb" aria-pressed="true" aria-label="Imagen 1 de Here at once"><img src="img/Diner%20ne%C3%B3n%20bajo%20la%20lluvia.png" alt="Diner neón bajo la lluvia"></button><button type="button" class="thumb" aria-pressed="false" aria-label="Imagen 2 de Here at once"><img src="img/Diner%20retro%20bajo%20ne%C3%B3n%20p%C3%BArpura.png" alt="Diner retro bajo neón púrpura"></button></div>
+  </div>
+</section>
+
+<section class="product" data-view="dungron">
+  <div class="wrap">
+    <p class="back"><a href="#proyectos">← Proyectos</a></p>
+    <h1 class="ptitle">Proyectos</h1>
+    <div class="pinfo">
+      <img class="pcover" src="img/Castillo%20g%C3%B3tico%20bajo%20la%20luna%20morada.png" alt="Portada de Dungron">
+      <div>
+        <h2>Dungron</h2>
+        <dl>
+          <dt>Género</dt><dd>Por definir</dd>
+          <dt>Plataforma</dt><dd>Por definir</dd>
+          <dt>Jugadores</dt><dd>Por definir</dd>
+          <dt>Fecha de lanzamiento</dt><dd>Próximamente</dd>
+        </dl>
+        <a class="official" href="#contacto">» Contacta con el estudio</a>
+      </div>
+    </div>
+    <hr>
+    <h3>■ Resumen</h3>
+    <p>Dungron es una experiencia de S+ Experiences actualmente en desarrollo: exploración visual y narrativa de un mundo propio, castillo gótico bajo una luna morada.</p>
+    <h3 class="gal">■ Imágenes</h3>
+    <img class="big" src="img/H%C3%A9roe%20ante%20el%20castillo%20g%C3%B3tico.png" alt="Imagen de Dungron">
+    <div class="thumbs"><button type="button" class="thumb" aria-pressed="true" aria-label="Imagen 1 de Dungron"><img src="img/H%C3%A9roe%20ante%20el%20castillo%20g%C3%B3tico.png" alt="Héroe ante el castillo gótico"></button><button type="button" class="thumb" aria-pressed="false" aria-label="Imagen 2 de Dungron"><img src="img/Castillo%20g%C3%B3tico%20bajo%20la%20luna%20morada.png" alt="Castillo gótico bajo la luna morada"></button></div>
+  </div>
+</section>
 </main>
 
-<footer data-view="quienes-somos servicios proyectos contacto">
+<footer data-view="quienes-somos servicios proyectos contacto crimsontree street-alone here-at-once dungron">
   <div class="wrap">
     <span>© 2026 S+ Experiences</span>
     <span>“Leaving stories printed in your mind.”</span>
@@ -462,7 +583,8 @@ nav a.on{color:#fff;font-weight:700}
 
 <script>
 (function(){
-  var VIEWS=['quienes-somos','servicios','proyectos','contacto'];
+  var SLUGS=['crimsontree','street-alone','here-at-once','dungron'];
+  var VIEWS=['quienes-somos','servicios','proyectos','contacto'].concat(SLUGS);
   var EMAIL='tucorreo@ejemplo.com';
   var start=null;
   var hd=document.querySelector('header'),bt=document.querySelector('.burger');
@@ -485,7 +607,7 @@ nav a.on{color:#fff;font-weight:700}
     var h=location.hash.slice(1),v=VIEWS.indexOf(h)>-1?h:'home';
     document.querySelectorAll('[data-view]').forEach(function(el){el.hidden=el.dataset.view.split(' ').indexOf(v)<0});
     document.body.classList.toggle('home',v==='home');
-    document.querySelectorAll('#menu a').forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#'+h)});
+    document.querySelectorAll('#menu a').forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#'+(SLUGS.indexOf(h)>-1?'proyectos':h))});
     window.scrollTo(0,0);
     if(v==='proyectos'){
       if(start!==null){setFilter('todos');track.scrollTo({left:start*track.clientWidth,behavior:'instant'});start=null}
@@ -495,7 +617,7 @@ nav a.on{color:#fff;font-weight:700}
   window.addEventListener('hashchange',route);
 
   [].forEach.call(document.querySelectorAll('.prod'),function(p,i){
-    function go(){start=i;location.hash='proyectos'}
+    function go(){location.hash=SLUGS[i]}
     p.addEventListener('click',go);
     p.addEventListener('keydown',function(e){if(e.key==='Enter')go()});
   });
@@ -516,6 +638,13 @@ nav a.on{color:#fff;font-weight:700}
     note.textContent='Se abrirá tu aplicación de correo con el mensaje listo para enviar.';
   });
 
+  document.querySelectorAll('.product').forEach(function(p){
+    var big=p.querySelector('.big'),th=p.querySelectorAll('.thumb');
+    th.forEach(function(b){b.addEventListener('click',function(){
+      big.src=b.firstChild.src;
+      th.forEach(function(x){x.setAttribute('aria-pressed',x===b)});
+    })});
+  });
   route();
 })();
 </script>
