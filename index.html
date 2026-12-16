@@ -29,7 +29,7 @@ h3{font-size:1.25rem;margin-bottom:.6rem;color:var(--gold)}
 p{margin:0 0 1rem;max-width:62ch}
 
 header{position:sticky;top:env(safe-area-inset-top,0px);z-index:11;background:#0b0906}
-header::after{content:"";position:absolute;left:0;right:0;top:100%;height:34px;background:linear-gradient(#0b0906,rgba(11,9,6,0));pointer-events:none}
+header::after{content:"";position:absolute;left:0;right:0;top:100%;height:12px;background:linear-gradient(rgba(11,9,6,.16),rgba(11,9,6,0));pointer-events:none}
 body.home header{position:absolute;left:0;right:0;top:0;background:linear-gradient(rgba(0,0,0,.75),rgba(0,0,0,0))}
 body.home header::after{display:none}
 header .wrap{display:flex;align-items:center;justify-content:space-between;height:76px}
@@ -202,6 +202,12 @@ dd{margin:0}
 .thumb[aria-pressed="true"]{border-color:var(--gold)}
 .thumb img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
 @media (max-width:760px){.pinfo{grid-template-columns:1fr}.pcover{max-width:240px}}
+.about-top,.about{text-align:center}
+.about-top p,.about p{margin-left:auto;margin-right:auto}
+.about-logo{display:block;width:min(420px,80%);height:auto;margin:0 auto 2.5rem;filter:brightness(0) saturate(100%) invert(43%) sepia(80%) saturate(700%) hue-rotate(8deg) brightness(90%)}
+.about .two{grid-template-columns:1fr;gap:1.5rem}
+.about .refs,.about .scale{justify-content:center}
+.about .big-quote{margin-left:auto;margin-right:auto}
 </style>
 </head>
 <body class="home">
@@ -247,19 +253,15 @@ dd{margin:0}
 </div>
 
 <!-- QUIÉNES SOMOS -->
-<section class="pagehead" data-view="quienes-somos">
-  <div class="wrap"><h1>Quiénes somos</h1><p class="lead">Un estudio creativo de experiencias hechas para dejar huella.</p></div>
-</section>
-<section data-view="quienes-somos">
-  <div class="wrap two">
-    <div><h2>¿Qué es S+ Experiences?</h2></div>
-    <div>
-      <p>S+ Experiences es una marca y estudio creativo dedicado al desarrollo de videojuegos y de experiencias audiovisuales e interactivas. Su propósito es crear historias que desafíen los estándares establecidos en la industria, apostando por la innovación y la experimentación.</p>
-      <p>Cada propuesta busca que el usuario se sumerja por completo: ningún aspecto de su desarrollo debe desconectarlo de la experiencia.</p>
-    </div>
+<section class="about-top" data-view="quienes-somos">
+  <div class="wrap">
+    <h1 class="sr">Quiénes somos</h1>
+    <img class="about-logo" src="img/S%2B%20Experiences%20logo%20Eslogan.png" alt="S+ Experiences">
+    <p>S+ Experiences es un estudio creativo dedicado al desarrollo de videojuegos y de experiencias audiovisuales e interactivas.</p>
+    <p>Nuestro propósito es crear historias que desafíen los estándares de la industria y en las que puedas sumergirte por completo.</p>
   </div>
 </section>
-<section data-view="quienes-somos">
+<section class="about" data-view="quienes-somos">
   <div class="wrap two">
     <div><h2>Historia y origen del proyecto</h2></div>
     <div>
@@ -269,7 +271,7 @@ dd{margin:0}
     </div>
   </div>
 </section>
-<section data-view="quienes-somos">
+<section class="about" data-view="quienes-somos">
   <div class="wrap two">
     <div><h2>Concepto y propósito del estudio creativo</h2></div>
     <div>
@@ -278,7 +280,7 @@ dd{margin:0}
     </div>
   </div>
 </section>
-<section data-view="quienes-somos">
+<section class="about" data-view="quienes-somos">
   <div class="wrap two">
     <div>
       <h2>Misión</h2>
@@ -290,7 +292,7 @@ dd{margin:0}
     </div>
   </div>
 </section>
-<section data-view="quienes-somos">
+<section class="about" data-view="quienes-somos">
   <div class="wrap">
     <h2>Filosofía y valores</h2>
     <div class="cols">
@@ -300,7 +302,7 @@ dd{margin:0}
     </div>
   </div>
 </section>
-<section data-view="quienes-somos">
+<section class="about" data-view="quienes-somos">
   <div class="wrap">
     <h2>Personalidad de marca</h2>
     <div class="traits">
@@ -313,7 +315,7 @@ dd{margin:0}
     <p style="margin-top:2rem">Su tono de voz combina profesionalismo y cercanía: transmite calidad y confianza sin perder una actitud empática y comprensiva.</p>
   </div>
 </section>
-<section data-view="quienes-somos">
+<section class="about" data-view="quienes-somos">
   <div class="wrap two">
     <div>
       <h2>Significado del nombre S+</h2>
@@ -323,7 +325,7 @@ dd{margin:0}
     <div><div class="scale" aria-hidden="true"><span>C</span><span>B</span><span>A</span><span class="s">S</span><span class="sp">S+</span></div></div>
   </div>
 </section>
-<section data-view="quienes-somos">
+<section class="about" data-view="quienes-somos">
   <div class="wrap">
     <h2>Tagline</h2>
     <p class="big-quote">“Leaving stories printed in your mind.”</p>
