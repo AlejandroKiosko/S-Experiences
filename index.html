@@ -193,7 +193,10 @@ dd{margin:0}
 .official{display:block;max-width:300px;text-align:center;padding:1.1rem;border:1px solid var(--muted);text-decoration:none}
 .product hr{border:0;border-top:1px solid var(--muted);margin:3rem 0 2rem}
 .gal{margin-top:2.5rem}
-.big{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
+.gtrack{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.gtrack::-webkit-scrollbar{display:none}
+.thumb{transition:border-color .25s ease}
+.big{display:block;flex:0 0 100%;scroll-snap-align:start;width:100%;aspect-ratio:16/9;object-fit:cover}
 .thumbs{display:flex;justify-content:center;gap:.6rem;margin-top:.8rem}
 .thumb{width:150px;padding:0;border:2px solid transparent;background:none;cursor:pointer}
 .thumb[aria-pressed="true"]{border-color:var(--gold)}
@@ -490,7 +493,7 @@ dd{margin:0}
     <h3>■ Resumen</h3>
     <p>Crimsontree es una experiencia de S+ Experiences actualmente en desarrollo: exploración visual y narrativa de un mundo propio, castillo gótico bajo una luna carmesí.</p>
     <h3 class="gal">■ Imágenes</h3>
-    <img class="big" src="img/Caballero%20bajo%20la%20luna%20roja.png" alt="Imagen de Crimsontree">
+    <div class="gtrack"><img class="big" src="img/Caballero%20bajo%20la%20luna%20roja.png" alt="Imagen 1 de Crimsontree"><img class="big" src="img/Caballero%20ante%20el%20castillo%20carmes%C3%AD.png" alt="Imagen 2 de Crimsontree"><img class="big" src="img/Castillo%20G%C3%B3tico%20Bajo%20la%20Luna%20Carmes%C3%AD.png" alt="Imagen 3 de Crimsontree"></div>
     <div class="thumbs"><button type="button" class="thumb" aria-pressed="true" aria-label="Imagen 1 de Crimsontree"><img src="img/Caballero%20bajo%20la%20luna%20roja.png" alt="Caballero bajo la luna roja"></button><button type="button" class="thumb" aria-pressed="false" aria-label="Imagen 2 de Crimsontree"><img src="img/Caballero%20ante%20el%20castillo%20carmes%C3%AD.png" alt="Caballero ante el castillo carmesí"></button><button type="button" class="thumb" aria-pressed="false" aria-label="Imagen 3 de Crimsontree"><img src="img/Castillo%20G%C3%B3tico%20Bajo%20la%20Luna%20Carmes%C3%AD.png" alt="Castillo Gótico Bajo la Luna Carmesí"></button></div>
   </div>
 </section>
@@ -516,7 +519,7 @@ dd{margin:0}
     <h3>■ Resumen</h3>
     <p>Street alone es una experiencia de S+ Experiences actualmente en desarrollo: exploración visual y narrativa de un mundo propio, callejón cyberpunk bajo un cielo rojo.</p>
     <h3 class="gal">■ Imágenes</h3>
-    <img class="big" src="img/Callej%C3%B3n%20cyberpunk%20bajo%20un%20cielo%20rojo.png" alt="Imagen de Street alone">
+    <div class="gtrack"><img class="big" src="img/Callej%C3%B3n%20cyberpunk%20bajo%20un%20cielo%20rojo.png" alt="Imagen 1 de Street alone"></div>
     <div class="thumbs"><button type="button" class="thumb" aria-pressed="true" aria-label="Imagen 1 de Street alone"><img src="img/Callej%C3%B3n%20cyberpunk%20bajo%20un%20cielo%20rojo.png" alt="Callejón cyberpunk bajo un cielo rojo"></button></div>
   </div>
 </section>
@@ -542,7 +545,7 @@ dd{margin:0}
     <h3>■ Resumen</h3>
     <p>Here at once es una experiencia de S+ Experiences actualmente en desarrollo: exploración visual y narrativa de un mundo propio, diner retro bajo neón púrpura.</p>
     <h3 class="gal">■ Imágenes</h3>
-    <img class="big" src="img/Diner%20ne%C3%B3n%20bajo%20la%20lluvia.png" alt="Imagen de Here at once">
+    <div class="gtrack"><img class="big" src="img/Diner%20ne%C3%B3n%20bajo%20la%20lluvia.png" alt="Imagen 1 de Here at once"><img class="big" src="img/Diner%20retro%20bajo%20ne%C3%B3n%20p%C3%BArpura.png" alt="Imagen 2 de Here at once"></div>
     <div class="thumbs"><button type="button" class="thumb" aria-pressed="true" aria-label="Imagen 1 de Here at once"><img src="img/Diner%20ne%C3%B3n%20bajo%20la%20lluvia.png" alt="Diner neón bajo la lluvia"></button><button type="button" class="thumb" aria-pressed="false" aria-label="Imagen 2 de Here at once"><img src="img/Diner%20retro%20bajo%20ne%C3%B3n%20p%C3%BArpura.png" alt="Diner retro bajo neón púrpura"></button></div>
   </div>
 </section>
@@ -568,7 +571,7 @@ dd{margin:0}
     <h3>■ Resumen</h3>
     <p>Dungron es una experiencia de S+ Experiences actualmente en desarrollo: exploración visual y narrativa de un mundo propio, castillo gótico bajo una luna morada.</p>
     <h3 class="gal">■ Imágenes</h3>
-    <img class="big" src="img/H%C3%A9roe%20ante%20el%20castillo%20g%C3%B3tico.png" alt="Imagen de Dungron">
+    <div class="gtrack"><img class="big" src="img/H%C3%A9roe%20ante%20el%20castillo%20g%C3%B3tico.png" alt="Imagen 1 de Dungron"><img class="big" src="img/Castillo%20g%C3%B3tico%20bajo%20la%20luna%20morada.png" alt="Imagen 2 de Dungron"></div>
     <div class="thumbs"><button type="button" class="thumb" aria-pressed="true" aria-label="Imagen 1 de Dungron"><img src="img/H%C3%A9roe%20ante%20el%20castillo%20g%C3%B3tico.png" alt="Héroe ante el castillo gótico"></button><button type="button" class="thumb" aria-pressed="false" aria-label="Imagen 2 de Dungron"><img src="img/Castillo%20g%C3%B3tico%20bajo%20la%20luna%20morada.png" alt="Castillo gótico bajo la luna morada"></button></div>
   </div>
 </section>
@@ -639,11 +642,12 @@ dd{margin:0}
   });
 
   document.querySelectorAll('.product').forEach(function(p){
-    var big=p.querySelector('.big'),th=p.querySelectorAll('.thumb');
-    th.forEach(function(b){b.addEventListener('click',function(){
-      big.src=b.firstChild.src;
-      th.forEach(function(x){x.setAttribute('aria-pressed',x===b)});
-    })});
+    var g=p.querySelector('.gtrack'),th=p.querySelectorAll('.thumb');
+    th.forEach(function(x,i){x.addEventListener('click',function(){g.scrollTo({left:i*g.clientWidth,behavior:'smooth'})})});
+    g.addEventListener('scroll',function(){
+      var n=Math.round(g.scrollLeft/(g.clientWidth||1));
+      th.forEach(function(x,i){x.setAttribute('aria-pressed',i===n)});
+    });
   });
   route();
 })();
